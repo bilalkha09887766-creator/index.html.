@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Janu</title>
+<meta name="claude:search" content="A romantic birthday greeting page in Roman Urdu, in red and pink with hearts and roses. Tap the heart to open it, read a love letter, open reason cards, blow out a candle and see a promise.">
+<style>
+:root{--deep:#5c0a24;--red:#c9184a;--pink:#ffb3c6;--cream:#fff5f7;--ink:#4a0a1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--deep);background-image:radial-gradient(circle at 50% 0,var(--red),var(--deep) 65%);color:#fff;font:17px/1.7 system-ui,sans-serif;text-align:center}
+h1,h2{font-family:Georgia,serif;line-height:1.25;margin:0 0 16px}
+section{max-width:620px;margin:0 auto;padding:46px 20px}
+button{font:inherit;cursor:pointer}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#intro{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#heart{font-size:120px;background:none;border:0;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{30%{transform:scale(1.15)}60%{transform:scale(1)}}
+</style>
+<section id="intro">
+  <h1>Meri Janu ke liye<br>dil se ek tohfa</h1>
+  <button id="heart" aria-label="Tohfa kholein">💝</button>
+  <p id="tap">Dil par tap karein</p>
+  <div id="count" aria-live="assertive" style="font:italic bold 130px Georgia,serif;color:var(--pink)"></div>
+</section>
+
+<main id="main" class="hidden">
+<style>
+h1.big{font-size:clamp(38px,11vw,64px);color:var(--pink);font-style:italic}
+.roses{font-size:44px}
+</style>
+<section>
+  <div class="roses">🌹 ❤️ 🌹</div>
+  <h1 class="big">Advance Happy Birthday,<br>Meri Jaan!</h1>
+  <p>Aap ka din aane wala hai, Janu. Sab se pehli mubarak meri taraf se!</p>
+</section>
+
+<style>
+.letter{background:var(--cream);color:var(--ink);border-radius:20px;border:3px double var(--red);padding:28px 22px;text-align:left;box-shadow:0 16px 40px #0006;font-family:Georgia,serif}
+</style>
+<section>
+  <h2>Aap ke naam ek khat</h2>
+  <button id="env" aria-label="Lifafa kholein"><span class="flap"></span><span class="seal">❤️</span></button>
+  <p id="envhint">Lifafa kholne ke liye tap karein ✉️</p>
+  <div class="letter hidden" id="letter">
+    <p>Meri pyari Janu,</p>
+    <p>Salgirah bohat bohat mubarak. Aap meri jaan ka tota bhi hain aur meri jungli billi bhi, aur mujhe aap ka har roop pyara hai.</p>
+    <p>Aap mein itni achhi baatein hain ke main sab bata nahin sakta.</p>
+    <p>Aur haan, meri takleef par roya na karein. Aap ki muskurahat hi meri dawa hai.</p>
+    <p>Sirf aap ka ❤️</p>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.c{min-height:140px;border:0;border-radius:20px;padding:16px;background:var(--pink);color:var(--ink);font-weight:600}
+.c span{display:block;font-size:44px}
+.c.open{background:var(--cream)}
+</style>
+<section>
+  <h2>Mujhe aap kyun pasand hain</h2>
+  <p>Har dil par tap karein</p>
+  <div class="cards">
+    <button class="c" data-t="Aap mujhe samajhti hain"><span>💗</span>Wajah 1</button>
+    <button class="c" data-t="Aap mujh par bharosa karti hain"><span>💞</span>Wajah 2</button>
+    <button class="c" data-t="Aap meri baat ka maan rakhti hain"><span>💖</span>Wajah 3</button>
+    <button class="c" data-t="Meri takleef par aap ki aankhein bhar aati hain"><span>💓</span>Wajah 4</button>
+  </div>
+  <p>Aur baqi baatein? Wo itni hain ke jab paas aaogi, har baar bataunga 🌹</p>
+</section>
+
+<style>
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.bal{font-size:64px;background:none;border:0;animation:float 2.4s ease-in-out infinite}
+.bal:nth-child(even){animation-delay:-1.2s}
+@keyframes float{50%{transform:translateY(-18px) rotate(6deg)}}
+#balmsg{min-height:2em;font:italic 24px Georgia,serif;color:var(--pink)}
+</style>
+<section>
+  <h2>Ghubare phorein 🎈</h2>
+  <p>Har ghubare mein ek dua chhupi hai</p>
+  <div class="balloons">
+    <button class="bal" data-m="Aap hamesha hansti rahein 😊">🎈</button>
+    <button class="bal" data-m="Allah aap ko sehat aur lambi umar de 🤲">🎈</button>
+    <button class="bal" data-m="Aap ki har khwahish poori ho ✨">🎈</button>
+    <button class="bal" data-m="Hamara saath hamesha rahe ❤️">🎈</button>
+    <button class="bal" data-m="Meri jungli billi, meow! 🐱">🎈</button>
+  </div>
+  <p id="balmsg" aria-live="polite"></p>
+</section>
+
+<style>
+#cake{font-size:100px;animation:float 3s ease-in-out infinite}
+#blow{background:var(--pink);border:0;border-radius:99px;padding:13px 28px;font-weight:700;color:var(--ink)}
+</style>
+<section>
+  <h2>Ab ek wish maangein</h2>
+  <div id="cake">🎂🕯️</div>
+  <p id="wish">Aankhein band karein, wish maangein, phir button dabayein.</p>
+  <button id="blow">Mombatti bujhayein</button>
+</section>
+
+<style>
+.promise{border:2px solid var(--pink);border-radius:20px;padding:26px 20px}
+.promise p{font:italic 26px/1.5 Georgia,serif;margin:0}
+</style>
+<section id="promise" class="hidden">
+  <h2>Mera aap se waada 💍</h2>
+  <div class="promise"><p>Main hamesha aap ka khayal rakhunga.</p></div>
+</section>
+
+<style>
+canvas.show{display:block;width:100%;max-width:420px;height:320px;margin:auto}
+#fire{background:var(--pink);border:0;border-radius:99px;padding:13px 28px;font-weight:700;color:var(--ink)}
+</style>
+<section>
+  <h2>Mera dil, aap ke naam</h2>
+  <canvas id="love" class="show" width="420" height="320" role="img" aria-label="Sitaron se banta hua dil"></canvas>
+</section>
+
+<section>
+  <h2>Aap ke liye aatishbazi 🎆</h2>
+  <canvas id="sparks" class="show" width="420" height="320" aria-hidden="true"></canvas>
+  <button id="fire">Aatishbazi chalayein</button>
+</section>
+
+<style>
+.qa{display:grid;gap:10px}
+.qa button,#again{border:0;border-radius:14px;padding:12px;background:var(--cream);color:var(--ink);font-weight:600}
+.qa button.ok{background:#9be7a6;animation:pop .5s}
+.qa button.bad{animation:shake .4s;opacity:.55}
+@keyframes pop{50%{transform:scale(1.08)}}
+@keyframes shake{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+#qmsg{min-height:2em;color:var(--pink);font-weight:600}
+</style>
+<section>
+  <h2>Aap mujhe kitna jaanti hain? 😄</h2>
+  <p id="qtext"></p>
+  <div class="qa" id="qa"></div>
+  <p id="qmsg" aria-live="polite"></p>
+</section>
+
+<style>
+.boxes{display:flex;justify-content:center;gap:14px}
+.box{font-size:66px;background:none;border:0;animation:float 2.4s ease-in-out infinite}
+.box:nth-child(2){animation-delay:-.8s}.box:nth-child(3){animation-delay:-1.6s}
+#gmsg{min-height:3em;font:italic 24px Georgia,serif;color:var(--pink)}
+#gmsg.in{animation:pop .6s}
+</style>
+<section>
+  <h2>Teen tohfa dabbe 🎁</h2>
+  <p>Har dabbe mein ek alag surprise hai</p>
+  <div class="boxes">
+    <button class="box" data-i="🌹" data-m="Ek gulab, meri Janu ke naam" aria-label="Pehla dabba">🎁</button>
+    <button class="box" data-i="🤗" data-m="Ek bari si jhappi, abhi aa kar le lein" aria-label="Doosra dabba">🎁</button>
+    <button class="box" data-i="💍" data-m="Mera waada: hamesha aap ka khayal rakhunga" aria-label="Teesra dabba">🎁</button>
+  </div>
+  <p id="gmsg" aria-live="polite"></p>
+</section>
+
+<style>
+.night{position:relative;height:300px;border-radius:20px;background:linear-gradient(#0b0b2e,#2a1458);overflow:hidden}
+.night button{position:absolute;background:none;border:0;color:#ffe9a8;font-size:30px;padding:6px;animation:twinkle 1.8s ease-in-out infinite alternate}
+.night button.lit{color:var(--pink);animation:none;transform:scale(1.5)}
+@keyframes twinkle{from{opacity:.45;transform:scale(.85)}to{opacity:1;transform:scale(1.15)}}
+#smsg{min-height:3em;font:italic 24px Georgia,serif;color:var(--pink)}
+</style>
+<section>
+  <h2>Sitaron bhara aasman 🌙</h2>
+  <p>Kisi sitare par tap karein</p>
+  <div class="night" id="night"></div>
+  <p id="smsg" aria-live="polite"></p>
+</section>
+
+<style>
+.ans{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.ans button{border:0;border-radius:99px;padding:12px 30px;font-weight:700;background:var(--cream);color:var(--ink);transition:transform .25s}
+#reply{font:italic 24px Georgia,serif;min-height:2em}
+</style>
+<section>
+  <h2>Ek aakhri sawal 🙈</h2>
+  <p>Kya aap mujh se pyar karti hain?</p>
+  <div class="ans"><button id="yes">Haan ❤️</button><button id="no">Nahin 😜</button></div>
+  <p id="reply" aria-live="polite"></p>
+</section>
+<style>
+#env{position:relative;display:block;margin:auto;width:260px;max-width:100%;height:160px;border:0;border-radius:12px;background:var(--pink);overflow:hidden;animation:float 2.4s ease-in-out infinite}
+.flap{position:absolute;top:0;left:0;right:0;height:90px;background:#ff8fab;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+.seal{position:absolute;left:0;right:0;top:62px;font-size:40px}
+#env.open .flap{transform:scaleY(0)}
+.letter:not(.hidden){animation:unfold .9s ease-out}
+@keyframes unfold{from{opacity:0;transform:translateY(-60px) scaleY(.2)}}
+.pet{position:fixed;font-size:44px;pointer-events:none;z-index:2}
+#billi{bottom:6px;left:-70px;animation:walk 16s linear infinite}
+#tota{top:8%;left:-70px;animation:fly 12s ease-in-out infinite}
+@keyframes walk{from{transform:translateX(0) scaleX(-1)}to{transform:translateX(calc(100vw + 140px)) scaleX(-1)}}
+@keyframes fly{0%{transform:translate(0,0) scaleX(-1)}25%{transform:translate(28vw,40px) scaleX(-1)}50%{transform:translate(55vw,0) scaleX(-1)}75%{transform:translate(80vw,40px) scaleX(-1)}100%{transform:translate(calc(100vw + 140px),0) scaleX(-1)}}
+</style>
+<div class="pet" id="billi" aria-hidden="true">🐈</div>
+<div class="pet" id="tota" aria-hidden="true">🦜</div>
+<style>
+#dil{border:2px solid var(--pink);background:transparent;color:#fff;border-radius:99px;padding:13px 28px;font-weight:700}
+</style>
+<section>
+  <button id="dil">Dil ki ek aakhri baat 💌</button>
+  <div class="letter hidden" id="dilbaat">
+    <p>Meri jaan,</p>
+    <p>Aap meri sab se achhi dost hain, meri biwi, meri partner in crime, meri jaan, mera sab kuch.</p>
+    <p>Bas ek baat yaad rakhna: agar main kabhi ghusse mein hoon to meri baat ka bura na manna, aur hamesha mera saath dena.</p>
+    <p>Aap jaanti hain ke main abhi kis mushkil mein hoon. Mujhe apni biwi par, apni mohabbat par yaqeen hai ke aap mujhe is haal mein nahin dekh sakti.</p>
+    <p>Meri jaan, please mujhe is mushkil se nikalne mein meri madad karein. Mere paas 1 January tak ka waqt hai. Bas himmat karein. Mujhe aap par poora bharosa hai.</p>
+    <p>Sirf aap ka ❤️</p>
+  </div>
+</section>
+<section>
+  <button id="moti" style="background:var(--pink);color:var(--ink);border:0;border-radius:99px;padding:13px 28px;font-weight:700">Moti, ye aap ke liye 💌</button>
+  <div class="letter hidden" id="motibaat">
+    <p>Moti, meri jaan Kokab,</p>
+    <p>Ye birthday ka tohfa maine bohat takleef mein reh kar banaya hai. Phir bhi banaya, taake aap ko pehle hi wish kar sakoon.</p>
+    <p>Koi mujhe paise nahin de raha. Maine un logon se kaha hai ke mujhe meri biwi hi nikale gi, aur 40 ya 50 hazar ka intezam ho jaye ga. Wo hansne lage.</p>
+    <p>Moti, in ko chup karwana hai. Mujhe apni jaan par poora bharosa hai. Aaj bata dein ke biwi kya hoti hai ❤️</p>
+  </div>
+</section>
+</main>
+
+<style>
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#sky i{position:absolute;bottom:-40px;font-style:normal;opacity:.45;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(40deg)}}
+#music{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));border:0;border-radius:99px;padding:10px 16px;background:var(--cream);color:var(--ink);font-weight:700}
+main section{transition:opacity .8s,transform .8s}
+main section.wait{opacity:0;transform:translateY(40px)}
+.c{transition:transform .5s,background .3s}
+.c.open{transform:rotateY(360deg)}
+h1.big{animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 24px var(--pink)}}
+</style>
+<style>
+h2{background:linear-gradient(90deg,#fff,#ffb3c6,#ffd166,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-300% 0}}
+main section.wait{transform:translateY(50px) scale(.9)}
+main section button:not(.bal):not(.box):not(.night button):not(#env):not(.c){animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #ffb3c600,0 0 22px #ffb3c6}}
+.c span,.roses{display:block;animation:beat 1.4s ease-in-out infinite}
+.tap{position:fixed;pointer-events:none;z-index:3;font-size:26px;animation:up 1s ease-out forwards}
+@keyframes up{to{transform:translateY(-70px) scale(1.6);opacity:0}}
+</style>
+<div id="sky" aria-hidden="true"></div>
+<button id="music" class="hidden">🎵 Music bajayein</button>
+
+<script>
+function hearts(){
+  const icons=['❤️','🌹','💕','✨','🌸'];
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  for(let i=0;i<55;i++){
+    const e=document.createElement('div');
+    e.textContent=icons[i%icons.length];
+    e.style.cssText='position:fixed;top:-40px;pointer-events:none;font-size:'+(16+Math.random()*18)+'px;left:'+Math.random()*93+'vw';
+    document.body.appendChild(e);
+    if(!e.animate){e.remove();continue}
+    e.animate([{transform:'translateY(0)'},{transform:'translateY(110vh) rotate(300deg)'}],{duration:2800+Math.random()*2500,delay:Math.random()*900,fill:'backwards'}).onfinish=()=>e.remove();
+  }
+}
+const $=id=>document.getElementById(id);
+for(let i=0;i<18;i++){
+  const h=document.createElement('i');
+  h.textContent=['❤️','💕','🌸','🦜'][i%4];
+  h.style.cssText='left:'+Math.random()*95+'%;font-size:'+(14+Math.random()*16)+'px;animation-duration:'+(9+Math.random()*9)+'s;animation-delay:-'+Math.random()*12+'s';
+  $('sky').appendChild(h);
+}
+// Happy Birthday dhun (frequency, beats)
+const tune=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]];
+let audio;
+function play(){
+  const A=window.AudioContext||window.webkitAudioContext;
+  if(!A)return;
+  if(audio)audio.close();
+  audio=new A();
+  let t=audio.currentTime+.1;
+  tune.forEach(([f,b])=>{
+    const o=audio.createOscillator(),g=audio.createGain(),d=b*.45;
+    o.type='triangle';o.frequency.value=f;
+    g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+    o.connect(g).connect(audio.destination);o.start(t);o.stop(t+d);t+=d;
+  });
+}
+$('music').onclick=play;
+$('heart').onclick=()=>{
+  $('heart').classList.add('hidden');$('tap').classList.add('hidden');play();
+  ['3','2','1'].forEach((n,i)=>setTimeout(()=>{$('count').textContent=n},i*900));
+  setTimeout(reveal,2700);
+};
+function reveal(){
+  $('intro').classList.add('hidden');$('main').classList.remove('hidden');$('music').classList.remove('hidden');scrollTo(0,0);hearts();setTimeout(hearts,900);
+  if(!window.IntersectionObserver)return;
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('wait');io.unobserve(x.target)}}),{threshold:.1});
+  document.querySelectorAll('main section:not(#promise)').forEach(s=>{s.classList.add('wait');io.observe(s)});
+};
+document.querySelectorAll('.bal').forEach(b=>b.onclick=()=>{$('balmsg').textContent=b.dataset.m;b.textContent='💥';b.disabled=true});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Bikhre hue zarre mil kar dil banate hain
+const lc=$('love').getContext('2d');
+const dots=Array.from({length:420},(_,i)=>{
+  const a=i/420*Math.PI*2,k=i%3?1:.35+Math.random()*.65;
+  return {tx:210+k*11*16*Math.sin(a)**3,ty:145-k*11*(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a)),x:Math.random()*420,y:Math.random()*320};
+});
+let seen=false;
+function drawLove(t){
+  const r=$('love').getBoundingClientRect();
+  const on=r.height&&r.top<innerHeight*.85&&r.bottom>0;
+  if(on)seen=true;
+  if(!on&&seen){seen=false;dots.forEach(d=>{d.x=Math.random()*420;d.y=Math.random()*320})}
+  lc.clearRect(0,0,420,320);
+  const beat=still?1:1+.05*Math.max(0,Math.sin(t/180))**3;
+  if(on){
+    dots.forEach((d,i)=>{
+      d.x+=(d.tx-d.x)*(still?1:.035);d.y+=(d.ty-d.y)*(still?1:.035);
+      lc.fillStyle=i%5?'#ff8fab':'#fff5f7';
+      lc.beginPath();lc.arc(210+(d.x-210)*beat,150+(d.y-150)*beat,2.4,0,7);lc.fill();
+    });
+    lc.fillStyle='#fff';lc.font='italic bold 34px Georgia,serif';lc.textAlign='center';lc.fillText('Janu',210,150);
+  }
+  requestAnimationFrame(drawLove);
+}
+requestAnimationFrame(drawLove);
+const sc=$('sparks').getContext('2d');
+let sparks=[],running=false;
+function burst(){
+  const x=70+Math.random()*280,y=60+Math.random()*140,c=['#ffb3c6','#ffd166','#fff','#ff4d6d','#c77dff'][Math.random()*5|0];
+  for(let i=0;i<60;i++){
+    const a=i/60*Math.PI*2,v=1+Math.random()*2.5;
+    sparks.push({x,y,dx:Math.cos(a)*v,dy:Math.sin(a)*v,life:70,c});
+  }
+  if(!running){running=true;tick()}
+}
+function tick(){
+  sc.clearRect(0,0,420,320);
+  sparks=sparks.filter(p=>p.life-->0);
+  sparks.forEach(p=>{p.x+=p.dx;p.y+=p.dy;p.dy+=.035;sc.globalAlpha=Math.max(0,p.life/70);sc.fillStyle=p.c;sc.fillRect(p.x,p.y,3,3)});
+  sc.globalAlpha=1;
+  if(sparks.length)requestAnimationFrame(tick);else running=false;
+}
+$('fire').onclick=()=>{for(let i=0;i<6;i++)setTimeout(burst,i*350)};
+const quiz=[
+  ['Main aap ko pyar se kya kehta hoon?',['Sher ki bachi','Meri jaan ka tota','Madam ji'],1],
+  ['Aur aap ka doosra pyara naam?',['Jungli billi','Shehzadi','Chirya'],0],
+  ['Jab main takleef mein hota hoon to aap kya karti hain?',['So jati hain','Hansne lagti hain','Rone lag jati hain'],2]
+];
+let q=0;
+function ask(){
+  $('qa').textContent='';
+  if(q>=quiz.length){
+    $('qtext').textContent='Shabash! Aap mujhe bohat achhi tarah jaanti hain ❤️';
+    $('qmsg').textContent='';
+    const b=document.createElement('button');b.textContent='Dobara khelein';b.onclick=()=>{q=0;ask()};$('qa').appendChild(b);
+    hearts();return;
+  }
+  const [text,opts,right]=quiz[q];
+  $('qtext').textContent=text;$('qmsg').textContent='';
+  opts.forEach((o,i)=>{
+    const b=document.createElement('button');b.textContent=o;
+    b.onclick=()=>{
+      if(i!==right){b.className='bad';$('qmsg').textContent='Ghalat! Dobara koshish karein 🙈';return}
+      b.className='ok';$('qmsg').textContent='Bilkul sahi! 🥰';
+      $('qa').querySelectorAll('button').forEach(x=>x.disabled=true);
+      setTimeout(()=>{q++;ask()},900);
+    };
+    $('qa').appendChild(b);
+  });
+}
+ask();
+document.querySelectorAll('.box').forEach(b=>b.onclick=()=>{
+  b.textContent=b.dataset.i;
+  const m=$('gmsg');m.textContent=b.dataset.m;m.classList.remove('in');void m.offsetWidth;m.classList.add('in');hearts();
+});
+$('env').onclick=()=>{
+  $('env').classList.add('open');
+  setTimeout(()=>{$('env').classList.add('hidden');$('envhint').classList.add('hidden');$('letter').classList.remove('hidden');hearts()},750);
+};
+const duas=['Aap hamesha muskurati rahein','Hamara ghar khushiyon se bhara rahe','Aap ko kabhi koi gham na chhue','Aap ke saare khwab poore hon','Hum saath saath boorhe hon','Aap ki sehat hamesha achhi rahe','Meri jaan, aap chamakti rahein'];
+[[8,12],[42,5],[76,16],[22,42],[60,38],[12,72],[72,68]].forEach(([x,y],i)=>{
+  const b=document.createElement('button');
+  b.textContent='★';b.setAttribute('aria-label','Sitara '+(i+1));
+  b.style.cssText='left:'+x+'%;top:'+y+'%;animation-delay:-'+i*.4+'s';
+  b.onclick=()=>{b.classList.add('lit');$('smsg').textContent=duas[i]+' ✨'};
+  $('night').appendChild(b);
+});
+$('dil').onclick=()=>{$('dil').classList.add('hidden');$('dilbaat').classList.remove('hidden')};
+$('moti').onclick=()=>{$('moti').classList.add('hidden');$('motibaat').classList.remove('hidden');hearts()};
+addEventListener('pointerdown',e=>{
+  const h=document.createElement('div');h.className='tap';h.textContent='💖';
+  h.style.left=(e.clientX-13)+'px';h.style.top=(e.clientY-20)+'px';
+  document.body.appendChild(h);setTimeout(()=>h.remove(),1000);
+});
+let runs=0;
+function run(){
+  if(runs>=5){$('no').textContent='Haan ❤️';return}
+  runs++;
+  $('no').style.transform='translate('+(Math.random()*160-80)+'px,'+(Math.random()*120-60)+'px)';
+}
+$('no').onpointerenter=run;
+$('no').onclick=()=>{if(runs>=5)$('yes').click();else run()};
+$('yes').onclick=()=>{$('reply').textContent='Mujhe pata tha! Main bhi aap se bohat pyar karta hoon 🥰';hearts()};
+document.querySelectorAll('.c').forEach(c=>{
+  const front=c.innerHTML;
+  c.onclick=()=>{const o=c.classList.toggle('open');c.innerHTML=o?c.dataset.t:front};
+});
+$('blow').onclick=()=>{$('cake').textContent='🎂✨';$('wish').textContent='Aap ki har wish poori ho, meri jaan. Ameen!';$('promise').classList.remove('hidden');hearts()};
+</script>
+</body>
+</html>
